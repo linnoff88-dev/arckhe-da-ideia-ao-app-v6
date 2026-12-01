@@ -1,7 +1,7 @@
 # Publicaçêo concluída
 
-Curso público: https://linnoff88-dev.github.io/
-Repositório: https://github.com/linnoff88-dev/da-ideia-ao-app-v6
+Curso público: https://linnoff88-dev.github.io/arckhe-da-ideia-ao-app-v6/
+Repositório: https://github.com/linnoff88-dev/arckhe-da-ideia-ao-app-v6
 Ficha do portal: https://www.ARCKHÉ AI/cursos/318-da-ideia-ao-app-v6-desenvolva-com-ia-passo-a-passo/
 
 GitHub Pages usa main e raiz. Todas as URLs verificadas estêo em verificacao/publicado.json, com HTTP 200 e igualdade de bytes. Pushes dos catálogos:

@@ -1,7 +1,7 @@
 # Estado atual — 2026-10-05
 
-Publicado: https://linnoff88-dev.github.io/
-Repositório: https://github.com/linnoff88-dev/da-ideia-ao-app-v6
+Publicado: https://linnoff88-dev.github.io/arckhe-da-ideia-ao-app-v6/
+Repositório: https://github.com/linnoff88-dev/arckhe-da-ideia-ao-app-v6
 
 24 aulas em seis módulos, 72 cartões, aplicativo local, kit e capa. Auditor v6: 24/24 com nota 10/10; motor: 26/26; verificaçêo funcional e responsiva: 166; leitor simulado: notas finais >=9. Nêo houve teste com pessoas reais.
 

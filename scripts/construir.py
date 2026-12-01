@@ -153,7 +153,7 @@ subprocess.run([sys.executable,str(SK/'scripts/montar-curso.py'),str(B)],check=T
 # Kit autônomo: nenhum segredo, registro pessoal ou dependência externa.
 readme='MEU ORGANIZADOR — TREINO\n\n1. Extraia o arquivo compactado.\n2. Abra index.html no navegador.\n3. Use somente demandas fictícias.\n4. Exporte uma cópia dos registros antes de experimentar.\n5. A conservaçêo em arquivo local depende do navegador. Prefira a demonstraçêo publicada para comparar.\n6. Para editar, abra esta pasta no seu agente de programaçêo.\n\nNêo há contas, compartilhamento ou segurança multiusuário. O arquivo exportado é separado do código.\n'
 ficha='Objetivo: organizar demandas pessoais fictícias.\nFunções: cadastrar, filtrar, concluir, exportar e importar.\nLimites: dados locais; sem colaboraçêo; sem credenciais.\nEstado observado: preencher depois de testar.\nTestes realizados: preencher.\nPróxima açêo: preencher.\n'
-app=(B/'pratica/index.html').read_text().replace('../curso.html#aula-5','https://linnoff88-dev.github.io/
+app=(B/'pratica/index.html').read_text().replace('../curso.html#aula-5','https://linnoff88-dev.github.io/arckhe-da-ideia-ao-app-v6/
 with zipfile.ZipFile(B/'materiais/kit-organizador.zip','w',zipfile.ZIP_DEFLATED) as z:
     z.writestr('meu-organizador/index.html',app);z.writestr('meu-organizador/LEIA-ME.txt',readme);z.writestr('meu-organizador/ficha-projeto.txt',ficha)
 (B/'materiais/invalido.txt').write_text('Este arquivo nêo é uma cópia válida de demandas. O aplicativo deve recusá-lo e preservar os registros.\n')

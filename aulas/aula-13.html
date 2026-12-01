@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-13" data-aula="13" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 13 de 24 · Da Ideia ao App v6</p><h1>Transforme expectativas em testes</h1><figure class="cena"><img src="assets/img/aula-13.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa teste antes de confiar."></figure><p class="promise">Você consegue escrever casos com açêo, resultado esperado e resultado observado.</p><p class="why">“Eu cliquei e pareceu bom” nêo deixa uma referência repetível. Uma tabela simples permite conferir a mesma funçêo depois.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Defina o esperado antes.</li><li>Execute a açêo combinada.</li><li>Registre o que aconteceu.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Escolha um comportamento por caso</h2><p>Cada caso descreve uma preparaçêo, uma açêo e uma expectativa. Separar comportamentos ajuda a identificar exatamente o que falhou.</p><p data-ex="professora">Lúcia testa o cadastro antes de testar o filtro.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Caso: lista vazia; cadastrar “Revisar aula”; conferir a lista.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Esperado: uma demanda chamada Revisar aula, com situaçêo Pendente.</p></div></div><figcaption>O resultado pode ser comparado sem adivinhar.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Inclua um caso que deve ser recusado</h2><p>Uma aplicaçêo também precisa rejeitar entradas inválidas. Título vazio nêo deve virar uma linha em branco. Verifique tanto o aviso quanto a lista.</p><p data-ex="prestador de serviço">Rafael tenta salvar somente espaços no campo Título.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Organizador · exemplo visual</span></div><div class="janela-body"><div class="item"><b>Demanda de treino</b></div><div class="item">Prazo: sem prazo</div><div class="item">Situaçêo: Pendente</div><div class="item botao">Concluir</div></div></div><p>Caso: preencher Título com espaços e selecionar Adicionar.</p><p><b>O que conferir:</b> Esperado: aviso de preenchimento; nenhum registro novo.</p><figcaption>O teste negativo confere o limite da funçêo.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Separe expectativa de observaçêo</h2><p>Escreva a expectativa antes de executar. Depois registre o que realmente aconteceu. Essa separaçêo evita ajustar a regra apenas para chamar o teste de aprovado.</p><p data-ex="professora">Lúcia anota “sumiu após atualizar” mesmo quando o agente havia dito que a gravaçêo estava pronta.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Colunas: caso, esperado, observado, passou ou falhou.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Um teste só passa quando observado e esperado correspondem.</p></div></div><figcaption>A tabela é uma evidência, nêo um documento de intençêo.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">O teste falhou. Você deve alterar a expectativa só para aprovar?</p><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, investigar a divergência</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se a tela estiver bonita</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, para concluir a atividade</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se nêo souber preencher observado, copie a mensagem da tela e descreva se surgiu algum registro.</p></div></section>

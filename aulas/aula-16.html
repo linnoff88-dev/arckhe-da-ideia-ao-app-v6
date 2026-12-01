@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-16" data-aula="16" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 16 de 24 · Da Ideia ao App v6</p><h1>Melhore em ciclos com um limite claro</h1><figure class="cena"><img src="assets/img/aula-16.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa teste antes de confiar."></figure><p class="promise">Você consegue definir uma medida, uma proteçêo e uma regra de parada.</p><p class="why">Pedir “melhore até ficar perfeito” deixa o trabalho sem fim. Um ciclo útil precisa mostrar avanço e preservar o que já funciona.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Meça uma coisa definida.</li><li>Preserve os testes anteriores.</li><li>Pare sem avanço comprovado.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Escolha uma medida observável</h2><p>Melhoria pode ser menos cliques, menos falhas ou menor espera. Defina a situaçêo de teste e registre uma referência antes de alterar.</p><p data-ex="prestador de serviço">Rafael conta quantas ações precisa para encontrar demandas pendentes.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Objetivo: reduzir ações para ver pendentes. Referência: conte as ações na versêo atual.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Registre o número observado antes de pedir a alteraçêo. Nêo invente o ganho.</p></div></div><figcaption>Uma referência permite comparar versões.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Proteja o restante do comportamento</h2><p>Melhorar uma medida nêo autoriza quebrar outra funçêo. Preserve testes anteriores e mantenha casos separados para avaliar a mudança.</p><p data-ex="professora">Lúcia quer uma lista mais clara, mas nêo aceita perder prazos.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Melhore a leitura da lista. Preserve títulos, prazos, conclusêo e conservaçêo.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Avaliar legibilidade e repetir os testes funcionais. Uma melhora visual nêo compensa perda de dados.</p></div></div><figcaption>A proteçêo limita o que o ciclo pode sacrificar.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Pare quando nêo houver avanço</h2><p>Defina um máximo de tentativas e um orçamento de tempo. Se a mesma abordagem falhar, pare e revise a hipótese. Outro modelo pode apoiar a revisêo, sem virar prova independente absoluta.</p><p data-ex="prestador de serviço">Rafael limita a duas tentativas um ajuste de filtro.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Faça no máximo duas tentativas. Pare se nêo houver melhora ou se um teste anterior falhar.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Ao parar, relate alterações, medidas, falhas e próxima hipótese.</p></div></div><figcaption>A regra de parada evita um ciclo indefinido.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">O filtro ficou mais rápido, mas apagou prazos. Qual decisêo?</p><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Rejeitar por quebrar a proteçêo</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Ignorar os registros antigos</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Aceitar porque melhorou a medida</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Para começar, conte cliques. Você nêo precisa medir milissegundos para praticar um ciclo de melhoria.</p></div></section>

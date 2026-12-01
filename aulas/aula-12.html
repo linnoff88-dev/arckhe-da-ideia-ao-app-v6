@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-12" data-aula="12" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 12 de 24 · Da Ideia ao App v6</p><h1>Deixe instruções para a próxima mudança</h1><figure class="cena"><img src="assets/img/aula-12.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa entenda como seu aplicativo funciona."></figure><p class="promise">Você consegue montar uma ficha que permita retomar o projeto sem reconstruí-lo.</p><p class="why">Conversas longas perdem decisões importantes. Um pequeno registro do projeto ajuda você e o agente a continuar.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Documente o estado real.</li><li>Preserve regras importantes.</li><li>Deixe uma próxima açêo.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Descreva o que existe agora</h2><p>A ficha do projeto deve retratar o estado atual. Inclua funções existentes, arquivos relevantes e limites. Nêo misture desejos futuros com comportamento já entregue.</p><p data-ex="prestador de serviço">Rafael registra que o aplicativo funciona num arquivo e nêo compartilha registros.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Estado atual: arquivo index.html; cadastrar, filtrar, concluir e exportar; dados locais.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Limites: sem contas, sem colaboraçêo, sem sincronizaçêo entre dispositivos.</p></div></div><figcaption>Um mapa pequeno reduz buscas e suposições.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Registre a regra que nêo pode quebrar</h2><p>Uma regra permanente deve acompanhar futuras alterações. No treino, nenhum título deve ser executado como conteúdo da página. Entradas do usuário precisam aparecer como texto.</p><p data-ex="professora">Lúcia cadastra um título com sinais de marcaçêo e espera vê-los literalmente.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Regra: títulos sêo texto. Nêo interpretar marcaçêo digitada pelo usuário.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Teste: digitar &lt;b&gt;Atividade&lt;/b&gt; deve mostrar os sinais e o texto, sem formatar a palavra.</p></div></div><figcaption>A regra protege um comportamento importante.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Faça uma passagem de <span class="gterm" data-def="Informações e materiais que ajudam o agente a entender seu pedido.">contexto</span> curta</h2><p>Ao encerrar, registre o que mudou, os testes executados e a próxima açêo. A próxima sessêo começa lendo isso. Nêo substitua evidências por “está tudo certo”.</p><p data-ex="prestador de serviço">Rafael anota que testou exportaçêo, mas ainda nêo testou importaçêo.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Resumo: alterei o rótulo; cadastro e conclusêo passaram; falta verificar a recuperaçêo.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Próxima açêo: importar a cópia numa janela privada de treino e conferir os registros.</p></div></div><figcaption>O próximo passo fica concreto e nêo repete o que já foi feito.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">O que deve aparecer como estado atual?</p><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Uma funçêo desejada para amanhê</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Um comportamento já verificado</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Uma promessa sem teste feito</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Uma nota de dez linhas é suficiente para começar. O essencial é estar correta e atualizada.</p></div></section>

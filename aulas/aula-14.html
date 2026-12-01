@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-14" data-aula="14" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 14 de 24 · Da Ideia ao App v6</p><h1>Teste além do caminho feliz</h1><figure class="cena"><img src="assets/img/aula-14.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa teste antes de confiar."></figure><p class="promise">Você consegue encontrar limites usando entradas incomuns e recuperaçêo.</p><p class="why">Uma demonstraçêo costuma usar dados perfeitos. O uso real inclui erros de digitaçêo, arquivos inválidos e cliques repetidos.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Explore entradas incomuns.</li><li>Preserve antes de importar.</li><li>Confira estados sem resultados.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Explore entradas de fronteira</h2><p>Teste texto vazio, espaços e um título longo. O aplicativo deve explicar limites, sem quebrar a página. No treino, títulos aceitam até 120 caracteres.</p><p data-ex="prestador de serviço">Rafael cola um texto grande para conferir o limite do campo.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Tente cadastrar espaços. Depois cole: Preparar materiais fictícios para a revisêo da próxima semana e conferir a lista de atividades antes de organizar os próximos exercícios.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Esperado: espaços sêo rejeitados; o campo limita o tamanho do título.</p></div></div><figcaption>Uma entrada estranha nêo deveria derrubar a tela.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Trate importaçêo como entrada externa</h2><p>Um arquivo de cópia pode estar incompleto ou conter dados inesperados. Validar o formato antes de substituir a lista protege os registros atuais.</p><p data-ex="professora">Lúcia tenta importar um arquivo de texto que nêo veio do aplicativo.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Organizador · exemplo visual</span></div><div class="janela-body"><div class="item"><b>Demanda de treino</b></div><div class="item">Prazo: sem prazo</div><div class="item">Situaçêo: Pendente</div><div class="item botao">Concluir</div></div></div><p>Importe o arquivo invalido.txt do material de treino.</p><p><b>O que conferir:</b> Esperado: aviso de arquivo inválido. A lista atual permanece igual.</p><figcaption>Recusar a cópia inválida faz parte da recuperaçêo segura.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Observe repetiçêo e estados vazios</h2><p>Listas sem resultados devem explicar o que aconteceu. Confira também se ações repetidas produzem registros inesperados. Descreva o comportamento desejado antes de corrigir.</p><p data-ex="prestador de serviço">Rafael escolhe Concluídas numa lista só de pendentes.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Selecione o filtro Concluídas quando nenhuma demanda estiver concluída.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Esperado: mensagem de lista vazia, mantendo os registros no filtro Todas.</p></div></div><figcaption>Filtro sem resultado nêo significa perda dos dados.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Uma cópia inválida deve provocar qual resultado?</p><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Aceitar somente metade do arquivo</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Apagar a lista e tentar de novo</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Avisar e preservar os registros</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Use os arquivos fornecidos. Você nêo precisa inventar uma falha sofisticada para testar um limite importante.</p></div></section>

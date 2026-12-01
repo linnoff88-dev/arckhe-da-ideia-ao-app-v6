@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-8" data-aula="8" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 8 de 24 · Da Ideia ao App v6</p><h1>Guarde um ponto de retorno</h1><figure class="cena"><img src="assets/img/aula-8.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa da conversa para uma tela utilizável."></figure><p class="promise">Você consegue recuperar os registros exportados e distinguir dados dos arquivos do aplicativo.</p><p class="why">Voltar uma tela ao estado anterior nêo recupera necessariamente seus registros. Código e dados precisam de cuidados separados.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Preserve os arquivos.</li><li>Exporte os registros.</li><li>Confirme a recuperaçêo.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Copie antes de experimentar</h2><p>Uma cópia datada preserva os arquivos do aplicativo. No computador, copie a pasta e acrescente a data ao nome. Experimente na cópia nova.</p><p data-ex="prestador de serviço">Rafael guarda meu-organizador-antes-do-filtro antes de pedir uma mudança.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Pasta preservada: meu-organizador-antes-do-filtro. Pasta de trabalho: meu-organizador.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Se a mudança falhar, abra o arquivo preservado para comparar o comportamento.</p></div></div><figcaption>A cópia precisa existir antes da alteraçêo.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Exporte os registros separadamente</h2><p>O aplicativo de treino conserva registros no navegador. Exportar baixa uma cópia dos dados. A pasta do código, sozinha, nêo contém esses registros.</p><p data-ex="professora">Lúcia exporta duas demandas fictícias antes de limpar seu navegador.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Clique Exportar cópia e guarde o arquivo recebido.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Esperado: um arquivo com os registros atuais. Abra-o como texto se quiser conferir o conteúdo.</p></div></div><figcaption>Uma cópia dos dados complementa a cópia do aplicativo.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Teste a recuperaçêo</h2><p>Uma cópia só é útil quando pode ser recuperada. Use uma janela de treino separada para importar o arquivo. Confira títulos e situações após restaurar.</p><p data-ex="prestador de serviço">Rafael importa uma cópia numa janela privada e confere as demandas.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Abra o aplicativo em uma janela privada. Selecione Importar cópia e escolha o arquivo exportado.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Esperado: os registros da cópia aparecem. A importaçêo substitui os dados da sessêo privada usada no teste.</p></div></div><figcaption>A recuperaçêo é verificada sem apagar sua janela original.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Você copiou index.html. Isso garante uma cópia dos registros?</p><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se o nome tiver uma data</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, qualquer arquivo inclui tudo</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, os dados ficam separados</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Janelas privadas abertas podem compartilhar a mesma sessêo. Feche as anteriores antes do teste; se o recurso estiver bloqueado, use outro navegador.</p></div></section>

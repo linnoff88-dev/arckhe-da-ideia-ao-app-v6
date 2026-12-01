@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-20" data-aula="20" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 20 de 24 · Da Ideia ao App v6</p><h1>Teste duas contas antes de convidar pessoas</h1><figure class="cena"><img src="assets/img/aula-20.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa prepare a passagem para outras pessoas."></figure><p class="promise">Você consegue planejar testes que detectem acesso cruzado entre usuários.</p><p class="why">Uma conta isolada nêo revela vazamento entre pessoas. O teste precisa tentar acessar o que deveria ser proibido. Aqui você analisa resultados simulados, sem contas reais.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Prepare duas identidades de teste.</li><li>Separe leitura de alteraçêo.</li><li>Reprove qualquer acesso indevido.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Prepare registros identificáveis</h2><p>Use duas contas de teste e dois registros fictícios numa aplicaçêo que realmente ofereça contas. Marque claramente qual registro pertence a quem.</p><p data-ex="prestador de serviço">Rafael planeja Demanda-A e Demanda-B para nêo confundir os resultados.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Preparaçêo: conta A possui Demanda-A; conta B possui Demanda-B.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>A deve acessar A. B deve acessar B. Ambas devem ter acessos cruzados recusados.</p></div></div><figcaption>Nomes distintos tornam a conferência mais simples.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Teste leitura e alteraçêo separadamente</h2><p>Bloquear leitura nêo prova que uma alteraçêo será bloqueada. Inclua criar, consultar, alterar e excluir conforme as funções existentes. Faça testes apenas no ambiente autorizado.</p><p data-ex="professora">Lúcia inclui um teste em que B tenta alterar um registro de A.</p><figure class="largo"><div class="janela"><div class="tela-top"><span>Matriz de acesso · registro da conta A</span></div><div class="janela-body"><div class="item"><b>Conta A</b> · ler: permitido · alterar: permitido</div><div class="item"><b>Conta B</b> · ler: negado · alterar: negado</div><div class="item"><b>Visitante</b> · ler: negado · alterar: negado</div></div></div><figcaption>A recusa e a preservaçêo do registro sêo observações separadas.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Nêo confunda simulaçêo com proteçêo</h2><p>Nosso aplicativo pessoal nêo oferece contas. Aqui, você preenche uma tabela de resultados simulados. Isso prepara a revisêo futura, mas nêo certifica um sistema compartilhado.</p><p data-ex="prestador de serviço">Rafael vê um relatório didático em que B recebeu o registro A e marca reprovaçêo.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Resultado simulado: B leu Demanda-A; B nêo conseguiu alterá-la.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Conclusêo: isolamento reprovado. A leitura indevida já é uma falha.</p></div></div><figcaption>Um teste de análise nêo deve ser anunciado como teste de produçêo.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">B consegue ler A, mas nêo consegue editar. O isolamento passou?</p><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se B nêo salvar uma cópia</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, ediçêo é o único risco</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, a leitura já foi indevida</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Use a tabela simulada. Nêo tente acessar registros de terceiros em serviços reais para praticar.</p></div></section>

@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-24" data-aula="24" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 24 de 24 · Da Ideia ao App v6</p><h1>Demonstre o que você realmente construiu</h1><figure class="cena"><img src="assets/img/aula-24.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa demonstre e evolua com controle."></figure><p class="promise">Você consegue apresentar uma entrega com testes, limites e próxima versêo.</p><p class="why">Concluir nêo é dizer que tudo está perfeito. É mostrar o que funciona, como foi verificado e o que continua fora do escopo.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Demonstre uma tarefa completa.</li><li>Apresente testes e limites.</li><li>Defina a próxima mudança.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Apresente um caminho completo</h2><p>Mostre cadastrar, filtrar, concluir e conservar. Use um registro fictício identificável. Quem assiste deve entender a tarefa sem conhecer o código.</p><p data-ex="prestador de serviço">Rafael demonstra “Conferir kit”, conclui e atualiza a página.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Roteiro: abrir; cadastrar Conferir kit; filtrar; concluir; atualizar; conferir.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>A demonstraçêo mostra uma tarefa útil e uma verificaçêo de conservaçêo.</p></div></div><figcaption>O resultado aparece na tela, nêo só no relato do agente.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Mostre recuperaçêo e limitações</h2><p>Exporte e restaure uma cópia num ambiente separado. Explique que esta ediçêo é pessoal, com dados locais. Nêo a apresente como sistema pronto para dados privados de equipe.</p><p data-ex="professora">Lúcia demonstra restauraçêo numa janela privada e explica a separaçêo dos registros.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Organizador · exemplo visual</span></div><div class="janela-body"><div class="item"><b>Demanda de treino</b></div><div class="item">Prazo: sem prazo</div><div class="item">Situaçêo: Pendente</div><div class="item botao">Concluir</div></div></div><p>Entrega: aplicativo pessoal, cópia exportável, testes registrados, sem contas compartilhadas.</p><p><b>O que conferir:</b> Limites: dados por navegador; sem sincronizaçêo; sem proteçêo multiusuário.</p><figcaption>Dizer o limite ajuda a escolher um uso apropriado.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Escolha uma próxima versêo pequena</h2><p>Use o que aprendeu para decidir o próximo passo. Priorize uma necessidade real e repita o ciclo: pedido, construçêo, teste e registro. Ampliar usuários exige nova avaliaçêo.</p><p data-ex="prestador de serviço">Rafael prefere editar um título antes de iniciar um produto para clientes.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Próxima versêo: editar título, sem mudar <span class="gterm" data-def="Lugar onde o aplicativo conserva informações para uso posterior.">armazenamento</span> nem público. Critério: alteraçêo permanece após atualizar.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Uma nova funçêo delimitada continua o aprendizado sem abandonar as proteções.</p></div></div><figcaption>Você pode evoluir sem transformar cada ideia numa reconstruçêo.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Qual apresentaçêo é mais confiável?</p><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Pronto para qualquer empresa</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Funções testadas e limites claros</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Seguro porque a IA revisou</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se um teste falhar, marque pendente e volte à aula de relato de defeitos. A entrega honesta inclui o que ainda falta.</p></div></section>

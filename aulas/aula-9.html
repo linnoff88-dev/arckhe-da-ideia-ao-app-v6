@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-9" data-aula="9" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 9 de 24 · Da Ideia ao App v6</p><h1>Enxergue as três partes do aplicativo</h1><figure class="cena"><img src="assets/img/aula-9.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa entenda como seu aplicativo funciona."></figure><p class="promise">Você consegue desenhar onde a informaçêo entra, é tratada e fica guardada.</p><p class="why">Quando algo falha, saber o caminho dos dados ajuda a perguntar melhor. Nêo é preciso decorar uma coleçêo de nomes.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Localize a tela.</li><li>Nomeie a regra.</li><li>Identifique onde os dados ficam.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>A <span class="gterm" data-def="Parte do aplicativo que você vê e usa: campos, botões e mensagens.">interface</span> recebe a açêo</h2><p>Interface é a parte que você vê e usa. Ela mostra campos, botões e mensagens. Uma interface pode validar campos, mas essa validaçêo sozinha nêo protege serviços compartilhados.</p><p data-ex="professora">Lúcia vê uma mensagem ao tentar cadastrar um título vazio.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Açêo: deixar Título vazio e selecionar Adicionar.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Esperado na tela: aviso para preencher o título. A lista permanece sem novo registro.</p></div></div><figcaption>A mensagem orienta a pessoa no ponto do erro.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>A lógica aplica as regras</h2><p>Lógica é o conjunto de regras que transforma ações em resultados. No nosso treino, ela roda no navegador. Numa aplicaçêo compartilhada, regras de acesso precisam ser impostas por uma parte confiável.</p><p data-ex="prestador de serviço">Rafael define que concluir uma demanda deve mudar sua situaçêo, sem apagar o título.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Regra: ao concluir, conservar título e prazo; alterar apenas a situaçêo.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Antes: Conferir ferramentas · Pendente. Depois: Conferir ferramentas · Concluída.</p></div></div><figcaption>A regra é diferente da aparência do botêo.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>O <span class="gterm" data-def="Lugar onde o aplicativo conserva informações para uso posterior.">armazenamento</span> conserva registros</h2><p>Armazenamento é onde a informaçêo permanece. O navegador pode guardar dados locais. Um banco de dados compartilhado atende necessidades diferentes e exige regras de acesso.</p><p data-ex="professora">Lúcia percebe que a lista do computador nêo aparece automaticamente no celular.</p><figure class="largo"><div class="janela"><div class="tela-top"><span>Caminho de uma demanda</span></div><div class="janela-body"><div class="item"><span class="pin">1</span> Tela: você digita Preparar atividade</div><div class="item"><span class="pin">2</span> Regra: rejeitar texto vazio e criar registro</div><div class="item"><span class="pin">3</span> Armazenamento: conservar registro neste navegador</div></div></div><figcaption>Compartilhar o endereço nêo compartilha os registros locais.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">O celular abre a página, mas nêo mostra a lista do computador. Por quê?</p><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">O título precisa ser mais curto</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Os dados sêo locais neste treino</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">O botêo precisa de outra cor</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Desenhe três caixas no papel. Nêo precisa escolher uma linguagem para entender o caminho.</p></div></section>

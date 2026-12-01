@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-11" data-aula="11" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 11 de 24 · Da Ideia ao App v6</p><h1>Faça a informaçêo sobreviver à página</h1><figure class="cena"><img src="assets/img/aula-11.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa entenda como seu aplicativo funciona."></figure><p class="promise">Você consegue verificar conservaçêo de dados e reconhecer seus limites.</p><p class="why">Ver um registro na tela nêo significa que ele foi guardado. Você precisa fechar, abrir e comparar.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Atualize e confira.</li><li>Saiba onde está sua cópia.</li><li>Nêo confunda aviso com prova.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Separe memória e conservaçêo</h2><p>Informações podem existir apenas enquanto a página está aberta. Nosso aplicativo usa <span class="gterm" data-def="Espaço do navegador que conserva pequenos registros entre visitas ao mesmo endereço.">localStorage</span>, um espaço do navegador que conserva registros entre visitas. Ele pode ser apagado pelo usuário.</p><p data-ex="professora">Lúcia salva “Preparar revisêo” e atualiza a página para conferir.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Cadastre “Preparar revisêo”. Atualize a página.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Esperado: o título e a situaçêo continuam na lista. Se sumirem, o teste falhou.</p></div></div><figcaption>Atualizar é um teste simples de conservaçêo.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Conheça a fronteira do navegador</h2><p>Os registros pertencem ao navegador e ao endereço usados. Outra máquina ou janela privada pode ter uma lista vazia. Isso é diferente de perder os registros originais.</p><p data-ex="prestador de serviço">Rafael abre uma janela privada e percebe que ela começa sem demandas.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Organizador · exemplo visual</span></div><div class="janela-body"><div class="item"><b>Demanda de treino</b></div><div class="item">Prazo: sem prazo</div><div class="item">Situaçêo: Pendente</div><div class="item botao">Concluir</div></div></div><p>Compare a janela original com uma janela privada.</p><p><b>O que conferir:</b> Original: conserva sua lista. Privada: possui <span class="gterm" data-def="Lugar onde o aplicativo conserva informações para uso posterior.">armazenamento</span> separado durante aquela sessêo.</p><figcaption>Uma lista vazia em outro <span class="gterm" data-def="Informações e materiais que ajudam o agente a entender seu pedido.">contexto</span> nêo prova apagamento da original.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Trate falha de gravaçêo como falha</h2><p>O navegador pode negar armazenamento. Nesse caso, o aplicativo precisa avisar, sem afirmar que salvou. Exporte cópias quando conseguir acessar seus dados.</p><p data-ex="professora">Lúcia nêo aceita “salvo” se a gravaçêo foi recusada.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Se o navegador recusar a gravaçêo, mostre um erro claro. Nêo informe sucesso.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Mensagem esperada: Nêo foi possível salvar. Tente exportar uma cópia e confira as configurações do navegador.</p></div></div><figcaption>Mensagens honestas evitam uma falsa sensaçêo de segurança.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Uma janela privada começa vazia. Qual é a primeira conclusêo?</p><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">A aplicaçêo nunca guardou dados</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Todos os registros foram apagados</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">É outro contexto de armazenamento</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se a lista parecer vazia, selecione Todas. Depois confira se está usando o mesmo navegador e endereço.</p></div></section>

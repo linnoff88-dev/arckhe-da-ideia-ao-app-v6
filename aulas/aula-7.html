@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-7" data-aula="7" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 7 de 24 · Da Ideia ao App v6</p><h1>Peça uma alteraçêo de cada vez</h1><figure class="cena"><img src="assets/img/aula-7.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa da conversa para uma tela utilizável."></figure><p class="promise">Você consegue descrever uma mudança pequena e verificar se ela preservou o restante.</p><p class="why">Pedidos simultâneos dificultam entender o que causou um defeito. Uma mudança delimitada deixa a revisêo mais clara.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Descreva uma alteraçêo delimitada.</li><li>Leia o resumo das mudanças.</li><li>Repita o caminho conhecido.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Nomeie o problema observado</h2><p>Diga onde estava, o que fez e o que aconteceu. “Melhore tudo” nêo identifica o problema. Uma descriçêo concreta evita reconstruções desnecessárias.</p><p data-ex="professora">Lúcia acha o rótulo “Item” confuso e prefere “Demanda”.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Troque apenas o rótulo Item por Demanda no formulário. Preserve as funções existentes.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>A mudança esperada é de texto. Cadastro e conclusêo devem continuar iguais.</p></div></div><figcaption>A alteraçêo tem uma fronteira fácil de conferir.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Peça um resumo das alterações</h2><p>Depois da ediçêo, peça quais arquivos mudaram e por quê. Compare o resumo com o pedido. Alterações fora do escopo merecem explicaçêo antes do aceite.</p><p data-ex="prestador de serviço">Rafael pede um filtro e percebe que o agente também quer trocar o <span class="gterm" data-def="Lugar onde o aplicativo conserva informações para uso posterior.">armazenamento</span>.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Organizador · exemplo visual</span></div><div class="janela-body"><div class="item"><b>Demanda de treino</b></div><div class="item">Prazo: sem prazo</div><div class="item">Situaçêo: Pendente</div><div class="item botao">Concluir</div></div></div><p>Adicione um filtro Pendentes. Nêo troque a forma de conservar os dados.</p><p><b>O que conferir:</b> Mudança permitida: seleçêo e lista filtrada. Mudança nêo solicitada: substituir o armazenamento.</p><figcaption>O resumo ajuda a encontrar expansêo indevida.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Repita o caminho que já funcionava</h2><p>Uma <span class="gterm" data-def="Uma funçêo que já funcionava e parou depois de uma alteraçêo.">regressêo</span> é uma funçêo antiga que parou após uma mudança. Repita cadastro e conclusêo mesmo quando alterar apenas o filtro.</p><p data-ex="professora">Lúcia cadastra outra demanda após mudar o rótulo. Ela confirma que o formulário continua funcionando.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Após a ediçêo, teste cadastrar, concluir e voltar ao filtro Todas.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Esperado: cadastro aparece; conclusêo muda a situaçêo; Todas exibe ambos os estados.</p></div></div><figcaption>Preservar o comportamento é parte da alteraçêo.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Após mudar um rótulo, o cadastro para. O que ocorreu?</p><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Uma regressêo no comportamento</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Uma nova regra de negócio</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Uma melhoria de desempenho</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Nêo precisa ler cada linha para começar. Compare o pedido, os arquivos alterados e os resultados dos testes.</p></div></section>

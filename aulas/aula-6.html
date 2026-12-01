@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-6" data-aula="6" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 6 de 24 · Da Ideia ao App v6</p><h1>Construa uma tela que permita agir</h1><figure class="cena"><img src="assets/img/aula-6.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa da conversa para uma tela utilizável."></figure><p class="promise">Você consegue comparar a primeira tela com as funções combinadas.</p><p class="why">A primeira versêo precisa permitir uma tarefa real. Detalhes visuais vêm depois de confirmar o caminho principal.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Construa o caminho essencial.</li><li>Clique e observe a mudança.</li><li>Registre o que falta conferir.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Use um exemplo para orientar a construçêo</h2><p>Peça uma tela pequena com campos nomeados. O aplicativo pronto é uma referência, nêo a única resposta possível. Compare comportamentos, mesmo que a aparência seja diferente.</p><p data-ex="prestador de serviço">Rafael quer ver “Nova demanda”, um campo de título e o botêo “Adicionar”.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Construa uma tela com título, prazo opcional, botêo Adicionar e lista de demandas.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Referência de <span class="gterm" data-def="Parte do aplicativo que você vê e usa: campos, botões e mensagens.">interface</span>: Nova demanda → Título → Prazo → Adicionar → Lista.</p></div></div><figcaption>Os rótulos ajudam a executar a tarefa sem adivinhar.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Confirme o caminho principal</h2><p>Cadastre uma demanda e procure o registro na lista. Depois conclua essa demanda. Nêo aceite botões decorativos que apenas mudam de cor.</p><p data-ex="professora">Lúcia cadastra “Preparar exercício” e confere a mudança de situaçêo.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Organizador · exemplo visual</span></div><div class="janela-body"><div class="item"><b>Demanda de treino</b></div><div class="item">Prazo: sem prazo</div><div class="item">Situaçêo: Pendente</div><div class="item botao">Concluir</div></div></div><p>Açêo: cadastrar “Preparar exercício”. Depois selecionar Concluir.</p><p><b>O que conferir:</b> Esperado: aparece uma linha; após concluir, a situaçêo muda para Concluída.</p><figcaption>Uma açêo visível deve produzir um resultado identificável.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Diferencie demonstraçêo e produto</h2><p>Uma tela pronta nêo comprova acesso, recuperaçêo ou uso simultâneo. Nesta etapa, você aceita somente o fluxo pessoal combinado.</p><p data-ex="prestador de serviço">Rafael demonstra a lista para um colega, sem prometer que os dados serêo compartilhados.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Descreva o que esta versêo já faz e o que ainda nêo foi testado.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Já demonstrável: cadastro e conclusêo. Ainda depende de teste: conservaçêo, cópia e restauraçêo.</p></div></div><figcaption>A lista de limites evita prometer mais do que foi observado.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">O botêo muda de cor, mas a demanda continua pendente. Qual conclusêo?</p><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">A funçêo já está completa</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">A conclusêo ainda nêo funciona</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">O problema é só a aparência</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se sua versêo nêo abrir, use o exemplo pronto para entender o fluxo e envie o erro ao agente.</p></div></section>

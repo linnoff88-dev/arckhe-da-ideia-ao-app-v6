@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-15" data-aula="15" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 15 de 24 · Da Ideia ao App v6</p><h1>Relate um defeito que outra pessoa consegue repetir</h1><figure class="cena"><img src="assets/img/aula-15.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa teste antes de confiar."></figure><p class="promise">Você consegue entregar um relato com passos, expectativa e evidência.</p><p class="why">“Deu erro” obriga o agente a adivinhar. Um relato reproduzível encurta a investigaçêo e ajuda a conferir a correçêo.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Descreva como repetir.</li><li>Investigue antes de ampliar.</li><li>Confira a correçêo pelo mesmo caso.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Descreva o caminho até a falha</h2><p>Inclua a tela inicial, a sequência de ações e os dados fictícios usados. Um relato pequeno é melhor que uma conversa cheia de impressões.</p><p data-ex="professora">Lúcia relata que uma demanda reaparece após atualizar, mesmo depois de concluída.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Passos: cadastrar Revisar; concluir; atualizar. Esperado: continua concluída. Observado: voltou a pendente.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>O relato permite testar conservaçêo da situaçêo, nêo apenas do título.</p></div></div><figcaption>A sequência identifica o comportamento que precisa ser corrigido.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Peça diagnóstico antes de reconstruçêo</h2><p>O agente deve investigar uma causa provável e propor uma mudança delimitada. Reescrever tudo pode introduzir novos defeitos e apagar decisões úteis.</p><p data-ex="prestador de serviço">Rafael pede para localizar a gravaçêo da situaçêo antes de trocar a aplicaçêo inteira.</p><figure class="largo"><div class="janela"><div class="tela-top"><i></i><i></i><i></i><span>Organizador · exemplo visual</span></div><div class="janela-body"><div class="item"><b>Demanda de treino</b></div><div class="item">Prazo: sem prazo</div><div class="item">Situaçêo: Pendente</div><div class="item botao">Concluir</div></div></div><p>Investigue por que a situaçêo nêo permanece. Preserve funções existentes e proponha a menor correçêo.</p><p><b>O que conferir:</b> Hipótese a verificar: a alteraçêo aparece na tela, mas nêo é gravada.</p><figcaption>Uma hipótese precisa ser confirmada no código e no teste.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Repita o teste após corrigir</h2><p>A correçêo só está demonstrada quando o caso original passa. Repita também um comportamento próximo para detectar regressões.</p><p data-ex="professora">Lúcia repete a conclusêo e depois cadastra outra demanda.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Após corrigir: repetir o caso original; cadastrar outro título; conferir os dois registros.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Aceite: situaçêo conservada e cadastro funcionando. Registre o resultado observado.</p></div></div><figcaption>O teste original deve continuar reconhecível depois da mudança.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">O agente corrigiu outro botêo. O caso relatado ainda falha. Está resolvido?</p><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, houve uma alteraçêo</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, falta passar o caso original</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se o agente concordar</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se nêo houver defeito na sua versêo, use o caso didático. Nêo precisa estragar seu aplicativo para aprender a relatar.</p></div></section>

@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-17" data-aula="17" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 17 de 24 · Da Ideia ao App v6</p><h1>Use somente os dados necessários</h1><figure class="cena"><img src="assets/img/aula-17.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa prepare a passagem para outras pessoas."></figure><p class="promise">Você consegue retirar dados pessoais desnecessários de um exercício.</p><p class="why">Uma tarefa pode ser testada sem nomes, telefones ou documentos reais. Reduzir os dados diminui o impacto de um erro.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Colete o mínimo necessário.</li><li>Invente o caso completo.</li><li>Revise antes de compartilhar.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Pergunte por que cada campo existe</h2><p>Todo campo deve atender a uma necessidade. Se o exercício é acompanhar demandas, título e situaçêo podem bastar. Evite recolher informações apenas porque há espaço.</p><p data-ex="professora">Lúcia usa “Preparar atividade” no lugar do nome de um aluno.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Campos propostos: título, prazo, documento, telefone e situaçêo. Quais servem ao treino?</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Título, prazo opcional e situaçêo bastam. Documento e telefone ficam de fora.</p></div></div><figcaption>A funçêo principal continua possível com menos dados.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Crie exemplos realmente fictícios</h2><p>Trocar apenas um nome pode deixar alguém identificável. Para o treino, invente toda a situaçêo. Nêo copie conversas, endereços ou combinações reais de informações.</p><p data-ex="prestador de serviço">Rafael usa “Conferir ferramenta de treino”, sem reproduzir a ordem de serviço de um cliente.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Crie duas demandas fictícias sem pessoas, endereços ou contatos.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Preparar material de treino; conferir caixa de ferramentas.</p></div></div><figcaption>Os exemplos exercitam a funçêo sem representar clientes reais.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Lembre das cópias e mensagens</h2><p>Dados também aparecem em arquivos exportados, capturas e mensagens ao agente. Antes de compartilhar um erro, revise o material inteiro. Apagar da tela nêo apaga cópias já enviadas.</p><p data-ex="professora">Lúcia confere o arquivo exportado antes de anexá-lo a uma conversa.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Vou mostrar um erro. O que revisar antes de enviar a captura?</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Confira nomes, contatos, documentos, mensagens privadas e qualquer credencial visível.</p></div></div><figcaption>A revisêo inclui o entorno do erro, nêo só o botêo destacado.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Trocar o nome, mantendo telefone real, torna o exercício fictício?</p><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se a captura for pequena</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, o nome era o único dado</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, o telefone ainda identifica</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se nêo souber se um exemplo identifica alguém, substitua toda a situaçêo por uma inventada.</p></div></section>

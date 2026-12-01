@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-19" data-aula="19" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 19 de 24 · Da Ideia ao App v6</p><h1><span class="gterm" data-def="Informações que concedem acesso, como senhas e chaves.">Credenciais</span> nêo pertencem à página</h1><figure class="cena"><img src="assets/img/aula-19.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa prepare a passagem para outras pessoas."></figure><p class="promise">Você consegue reconhecer informações que nêo podem ficar no conteúdo entregue ao navegador.</p><p class="why">Uma página entregue ao navegador pode ser inspecionada. Senhas e credenciais privilegiadas nêo podem depender de um botêo escondido.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Use valores fictícios no treino.</li><li>Nêo entregue segredos ao navegador.</li><li>Teste as permissões separadamente.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Reconheça o que concede poder</h2><p>Credenciais sêo informações que permitem acesso. Uma chave privilegiada permite operações amplas, como acesso administrativo. Ela precisa de proteçêo, assim como uma senha de banco. Nêo use exemplos reais ao pedir ajuda ao agente.</p><p data-ex="professora">Lúcia representa uma credencial por SEGREDO_FICTICIO numa explicaçêo.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>O agente pede uma senha real para montar uma tela de exemplo. Precisa?</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Nêo. Um exemplo didático usa valores fictícios e nêo conecta serviços.</p></div></div><figcaption>Exemplos nêo precisam conceder acesso real.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Entenda o limite do navegador</h2><p>Arquivos enviados ao navegador ficam disponíveis ao usuário. Colocar uma credencial numa variável nêo a torna secreta se ela chegar ao navegador.</p><p data-ex="prestador de serviço">Rafael rejeita uma soluçêo que inclui a senha diretamente no arquivo da página.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Uma variável chamada segredo no arquivo da página protege uma senha?</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Nêo. O conteúdo entregue ao navegador pode ser lido.</p></div></div><figcaption>O nome da variável nêo determina a proteçêo.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Combine controles com testes</h2><p>Em sistemas compartilhados, permissões, validaçêo e proteçêo de credenciais se complementam. Restrições de rede dependem da arquitetura. Cada visitante usa a conexêo de casa, do trabalho ou do celular. Por isso, nêo existe um endereço único para todos.</p><p data-ex="professora">Lúcia pede revisêo das regras de acesso, sem confiar apenas em bloquear endereços de rede.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Posso permitir apenas o endereço do site para proteger todas as chamadas dos visitantes?</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Nêo como regra geral. Navegadores fazem solicitações a partir de suas próprias conexões; <span class="gterm" data-def="Regra que decide o que cada pessoa pode ver ou fazer.">autorizaçêo</span> continua necessária.</p></div></div><figcaption>Nenhum controle isolado torna uma aplicaçêo impossível de invadir.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Uma senha foi enviada dentro da página, mas o campo está oculto. Está protegida?</p><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, o conteúdo pode ser lido</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se o nome for diferente</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, o campo nêo aparece</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Você nêo precisa contratar um serviço para resolver o exercício. O objetivo é reconhecer uma soluçêo inadequada.</p></div></section>

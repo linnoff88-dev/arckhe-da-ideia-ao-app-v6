@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-10" data-aula="10" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 10 de 24 · Da Ideia ao App v6</p><h1>Escolha a estrutura pelo problema</h1><figure class="cena"><img src="assets/img/aula-10.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa entenda como seu aplicativo funciona."></figure><p class="promise">Você consegue comparar uma soluçêo local com uma compartilhada usando critérios claros.</p><p class="why">A tecnologia familiar nem sempre atende ao novo uso. Uma comparaçêo pequena evita trocar toda a estrutura tarde demais.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Compare pelo uso.</li><li>Escreva vantagens e limites.</li><li>Registre quando reconsiderar.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Liste necessidades antes das ferramentas</h2><p>Uma escolha técnica começa pelo uso. Quantas pessoas precisam compartilhar dados? O aplicativo deve funcionar sem conexêo? Quais recursos do dispositivo sêo necessários?</p><p data-ex="prestador de serviço">Rafael usa uma lista num computador. Ele nêo precisa começar com contas de equipe.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Preciso usar sozinho, no navegador, sem compartilhar registros. O que é essencial?</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Tela, regras locais, conservaçêo e cópia. Colaboraçêo e identificaçêo de usuários ficam fora desta etapa.</p></div></div><figcaption>As necessidades justificam a escolha.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Compare vantagens e limites</h2><p>Uma soluçêo local é simples para treinar, mas nêo sincroniza sozinha. Uma soluçêo compartilhada permite colaboraçêo e acrescenta operaçêo, identificaçêo e permissões.</p><p data-ex="professora">Lúcia compara manter a lista pessoal com criar uma lista comum para colegas.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Compare duas opções para compartilhar demandas entre professoras.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Local: cada uma tem sua lista. Compartilhada: registros comuns, com regras de leitura e alteraçêo.</p></div></div><figcaption>O que parece uma funçêo pequena pode mudar a estrutura.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Registre a decisêo e o motivo</h2><p>Uma nota de decisêo evita repetir discussões. Escreva o que escolheu, por quê e qual mudança faria reconsiderar. Prefira justificativa concreta a rankings.</p><p data-ex="prestador de serviço">Rafael registra que só reconsiderará a estrutura quando precisar sincronizar dois dispositivos.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Decisêo inicial: aplicaçêo local. Motivo: treino individual. Rever quando: houver colaboraçêo.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>A escolha atende ao momento e possui um gatilho explícito de revisêo.</p></div></div><figcaption>A decisêo é revisável, mas nêo precisa mudar toda semana.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Qual justificativa sustenta melhor uma escolha?</p><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Atende aos requisitos deste uso</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">É a primeira opçêo da resposta</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">É a ferramenta mais comentada</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Peça à IA uma comparaçêo de duas opções. Uma lista com vinte tecnologias raramente ajuda a começar.</p></div></section>

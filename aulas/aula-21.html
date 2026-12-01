@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-21" data-aula="21" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 21 de 24 · Da Ideia ao App v6</p><h1>Publique uma demonstraçêo com limites visíveis</h1><figure class="cena"><img src="assets/img/aula-21.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa demonstre e evolua com controle."></figure><p class="promise">Você consegue preparar uma versêo de demonstraçêo e uma conferência de publicaçêo.</p><p class="why">Publicar coloca os arquivos ao alcance de outras pessoas. Uma demonstraçêo precisa dizer o que faz e onde seus dados ficam.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Publique só os arquivos previstos.</li><li>Explique os limites da demonstraçêo.</li><li>Teste como visitante.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Escolha exatamente o que vai publicar</h2><p>Uma página estática entrega arquivos ao navegador. Ela atende ao nosso aplicativo local. Nêo transforma automaticamente a lista numa aplicaçêo compartilhada.</p><p data-ex="professora">Lúcia compartilha a demonstraçêo e avisa que cada navegador terá registros próprios.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Texto de abertura: Demonstraçêo pessoal; dados locais; somente exemplos fictícios.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>O visitante entende que compartilhar o endereço nêo sincroniza a lista.</p></div></div><figcaption>O aviso faz parte do produto demonstrado.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Prepare uma versêo identificada</h2><p><span class="gterm" data-def="Ferramenta que registra versões dos arquivos e ajuda a comparar mudanças.">Git</span> registra versões dos arquivos. <span class="gterm" data-def="Serviço que hospeda projetos e o histórico de seus arquivos.">GitHub</span> hospeda repositórios, que sêo conjuntos de arquivos e seu histórico. GitHub Pages pode servir os arquivos de um site estático.</p><p data-ex="prestador de serviço">Rafael guarda a versêo testada antes de torná-la acessível.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Sequência: revisar arquivos; registrar versêo; enviar ao <span class="gterm" data-def="Conjunto de arquivos de um projeto, acompanhado de seu histórico de versões.">repositório</span>; habilitar publicaçêo estática.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Depois da publicaçêo, conferir o endereço recebido em uma janela limpa.</p></div></div><figcaption>Cada plataforma tem seus próprios passos e permissões.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Confira o endereço como visitante</h2><p>Abra a publicaçêo numa janela privada, sem outras sessões privadas abertas. Essa é a janela limpa usada neste teste. Confira imagens, navegaçêo e o caminho principal. Nêo use só a tela do editor como prova de que o site publicado funciona.</p><p data-ex="professora">Lúcia abre a demonstraçêo num navegador separado e cadastra uma demanda fictícia.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Conferir: página abre; adicionar funciona; filtro responde; atualizar conserva a demanda.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Registre o endereço e o resultado de cada verificaçêo.</p></div></div><figcaption>A verificaçêo deve ocorrer na versêo entregue ao visitante.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">A demonstraçêo abriu para duas pessoas. Isso prova colaboraçêo?</p><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, o endereço é igual</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, os dados podem ser locais</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se usam o mesmo filtro</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Você pode estudar a publicaçêo usando a demonstraçêo deste curso. Criar sua própria conta e configurar hospedagem fica no aprofundamento.</p></div></section>

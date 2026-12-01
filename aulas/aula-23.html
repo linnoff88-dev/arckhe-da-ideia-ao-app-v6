@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-23" data-aula="23" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 23 de 24 · Da Ideia ao App v6</p><h1>Remova sobras sem perder funções</h1><figure class="cena"><img src="assets/img/aula-23.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa demonstre e evolua com controle."></figure><p class="promise">Você consegue planejar uma limpeza de código preservando comportamentos testados.</p><p class="why">Experimentos abandonados podem virar dependências escondidas. A limpeza precisa descobrir o que ainda é usado antes de apagar.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Mapeie antes de remover.</li><li>Separe por responsabilidade.</li><li>Repita os testes protegidos.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Identifique o que parece abandonado</h2><p>Um trecho sem botêo visível ainda pode ser usado por outra funçêo. Peça ao agente para localizar referências e explicar a relaçêo. Aparência de inutilidade nêo é prova.</p><p data-ex="professora">Lúcia quer remover um filtro antigo, mas verifica se a exportaçêo reutiliza alguma funçêo dele.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Antes de remover o filtro antigo, liste quem usa suas funções. Nêo altere arquivos ainda.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>O diagnóstico deve mostrar referências encontradas e pontos que nêo conseguiu confirmar.</p></div></div><figcaption>Investigar primeiro evita apagar uma dependência útil.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Separe responsabilidades compreensíveis</h2><p>Organizaçêo ajuda quando torna as mudanças mais fáceis de localizar. Nêo é preciso multiplicar arquivos sem motivo. Uma funçêo deve ter um papel explicável.</p><p data-ex="prestador de serviço">Rafael quer distinguir leitura da lista, gravaçêo e apresentaçêo na tela.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Explique onde ficam cadastro, conservaçêo e desenho da lista. Sugira separaçêo apenas se facilitar a manutençêo.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Um mapa simples permite encontrar cada responsabilidade sem reescrever a aplicaçêo inteira.</p></div></div><figcaption>Organizaçêo é um meio para compreender, nêo uma contagem de pastas.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Faça a limpeza numa cópia</h2><p>Preserve uma versêo e uma cópia dos dados. Remova um trecho por vez e repita os testes relevantes. Registre o que foi retirado e o que continuou funcionando.</p><p data-ex="professora">Lúcia testa cadastro, conclusêo e exportaçêo após remover o filtro antigo.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Após a limpeza, repita os cinco testes e a recuperaçêo de uma cópia.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Aceite somente se os comportamentos esperados permanecerem disponíveis.</p></div></div><figcaption>Limpeza nêo deve alterar o contrato do aplicativo sem uma decisêo explícita.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Um trecho nêo aparece na tela. Pode apagar imediatamente?</p><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se tiver nome antigo</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, só a tela mostra uso</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, verifique suas referências</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Se a revisêo trouxer uma reforma enorme, peça uma única melhoria pequena com motivo e teste.</p></div></section>

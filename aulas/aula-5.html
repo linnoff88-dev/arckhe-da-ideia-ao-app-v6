@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-5" data-aula="5" data-tempo="15min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 5 de 24 · Da Ideia ao App v6</p><h1>Prepare uma pasta de treino</h1><figure class="cena"><img src="assets/img/aula-5.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa da conversa para uma tela utilizável."></figure><p class="promise">Você consegue abrir uma cópia do aplicativo sem misturar arquivos de trabalho.</p><p class="why">O agente precisa saber onde trabalhar. Uma pasta exclusiva reduz confusêo e facilita recuperar uma versêo anterior.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Use a pasta exclusiva.</li><li>Confira os arquivos encontrados.</li><li>Teste com dados inventados.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Experimente antes de configurar</h2><p>Abra o aplicativo de treino pelo link da prática. Ele funciona no navegador e usa dados locais. A leitura do curso funciona no celular; editar arquivos é mais confortável no computador.</p><p data-ex="professora">Lúcia testa cadastrar um material fictício antes de preparar o ambiente de ediçêo.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Abra o aplicativo de treino e cadastre “Preparar atividade”.</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Resultado esperado: a demanda aparece na lista. Nada é enviado a outro usuário.</p></div></div><figcaption>O exemplo pronto oferece uma referência para comparar sua versêo.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Separe os arquivos do exercício</h2><p>Baixe o kit da prática e extraia o arquivo compactado. Crie uma pasta chamada meu-organizador em Documentos. Guarde ali apenas os arquivos de treino.</p><p data-ex="prestador de serviço">Rafael mantém o exercício separado das planilhas de clientes.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Conteúdo do kit: index.html, LEIA-ME.txt e ficha-projeto.txt.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Abra index.html no navegador. A conservaçêo de dados em arquivo local varia; use também exportaçêo.</p></div></div><figcaption>O arquivo LEIA-ME explica o caminho local e suas limitações.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Conecte o agente à pasta certa</h2><p>No ambiente de programaçêo que você já utiliza, abra a pasta do exercício. Se tiver apenas um chat, use o caminho de análise. Um chat sem acesso a arquivos nêo altera seu aplicativo.</p><p data-ex="professora">Lúcia pede que o agente liste os arquivos antes de permitir qualquer mudança.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Leia apenas a pasta meu-organizador. Liste os arquivos encontrados. Nêo altere nada.</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>Confira se a lista contém index.html e os dois arquivos de orientaçêo.</p></div></div><figcaption>A resposta precisa corresponder aos arquivos reais da sua pasta.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">O agente mostra arquivos de outro projeto. O que fazer?</p><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Continuar só com nomes novos</button><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Pedir para corrigir tudo ali</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Parar e abrir a pasta correta</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Sem agente preparado, faça a prática no aplicativo pronto. A configuraçêo inicial pode levar mais tempo que esta aula.</p></div></section>

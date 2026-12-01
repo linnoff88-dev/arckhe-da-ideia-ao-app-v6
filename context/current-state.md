@@ -14,4 +14,4 @@ Pushes concluídos nos três remotos corretos. Nêo foi consultado Vercel. Commi
 
 API GitHub autorizada permanentemente pelo usuário em 2026-10-05; regra gravada em ~/.claude/CLAUDE.md e ~/.codex/AGENTS.md. Nenhuma API de modelos foi usada.
 
-Publicaçêo por checkouts isolados em /home/nmaldaner/projetos/output/da-ideia-ao-app-v6/publicacao/. Mudanças preexistentes dos clones principais foram preservadas. Os branches antigos de preparaçêo permanecem apenas como histórico local; a publicaçêo final usa codex/da-ideia-ao-app-v6-publicar.
+Publicaçêo por checkouts isolados em /home/nmaldaner/projetos/output/arckhe-da-ideia-ao-app-v6/publicacao/. Mudanças preexistentes dos clones principais foram preservadas. Os branches antigos de preparaçêo permanecem apenas como histórico local; a publicaçêo final usa codex/da-ideia-ao-app-v6-publicar.

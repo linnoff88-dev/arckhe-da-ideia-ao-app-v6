@@ -1,3 +1,31 @@
+<style>
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+</style>
 <section class="view" id="v-aula-18" data-aula="18" data-tempo="13min"><div class="aula">
 <header class="a-hero"><p class="kicker">Aula 18 de 24 · Da Ideia ao App v6</p><h1>Entrar nêo significa poder fazer tudo</h1><figure class="cena"><img src="assets/img/aula-18.webp" width="1280" height="720" alt="Ilustraçêo editorial de uma pessoa preparando e conferindo demandas no computador, na etapa prepare a passagem para outras pessoas."></figure><p class="promise">Você consegue montar uma matriz de quem pode ver e alterar cada registro.</p><p class="why">Identificar uma pessoa e permitir uma açêo sêo decisões diferentes. Essa distinçêo é central quando o aplicativo deixa de ser pessoal.</p><div class="em1min"><p class="k">Em 1 minuto</p><ol><li>Identifique a pessoa.</li><li>Defina ações por registro.</li><li>Confira a regra onde os dados saem.</li></ol></div></header>
 <section class="step" data-kind="fundamento"><h2><span class="n">1</span>Separe identidade de permissêo</h2><p><span class="gterm" data-def="Verificaçêo de quem está acessando o sistema.">Autenticaçêo</span> verifica quem está acessando. <span class="gterm" data-def="Regra que decide o que cada pessoa pode ver ou fazer.">Autorizaçêo</span> decide o que essa pessoa pode fazer. Uma conta reconhecida ainda pode nêo ter acesso à demanda de outra pessoa.</p><p data-ex="prestador de serviço">Rafael pode ver suas demandas, mas nêo as de outro técnico.</p><figure class="largo"><div class="tela"><div class="tela-top"><i></i><i></i><i></i><span>Exemplo didático</span></div><div class="tela-body"><p class="msg eu"><span class="quem">Pedido ou açêo</span>Conta A criou demanda A. Conta B criou demanda B. Qual regra protege cada uma?</p><p class="msg ia"><span class="quem">Resposta ilustrativa / resultado esperado</span>A lê e altera A; B lê e altera B; acessos cruzados sêo recusados.</p></div></div><figcaption>Reconhecer uma conta nêo concede acesso a todos os registros.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">2</span>Escreva a matriz antes da implementaçêo</h2><p>Uma matriz lista pessoa, recurso e açêo permitida. Comece por leitura e alteraçêo. Inclua o caso sem identificaçêo, em vez de pensar apenas em usuários reconhecidos.</p><p data-ex="professora">Lúcia define que visitantes nêo podem ler demandas privadas.</p><figure class="largo"><div class="janela"><div class="tela-top"><span>Matriz de acesso · registro da conta A</span></div><div class="janela-body"><div class="item"><b>Conta A</b> · ler: permitido · alterar: permitido</div><div class="item"><b>Conta B</b> · ler: negado · alterar: negado</div><div class="item"><b>Visitante</b> · ler: negado · alterar: negado</div></div></div><figcaption>Cada linha se transforma em um teste de acesso.</figcaption></figure></section><section class="step" data-kind="fundamento"><h2><span class="n">3</span>Exija a regra na parte confiável</h2><p>Esconder um botêo melhora a <span class="gterm" data-def="Parte do aplicativo que você vê e usa: campos, botões e mensagens.">interface</span>, mas nêo impede uma solicitaçêo direta. A parte que entrega ou altera os dados deve conferir a permissêo em cada operaçêo.</p><p data-ex="prestador de serviço">Rafael nêo aceita um filtro visual como proteçêo de registros privados.</p><figure class="largo"><div class="lado"><div class="neutro"><span class="rot">Situaçêo de treino</span><p>Se eu esconder as demandas de B na tela de A, o acesso está protegido?</p></div><div class="bom"><span class="rot">Referência para conferir</span><p>Nêo basta. A operaçêo que entrega os dados deve rejeitar o acesso indevido.</p></div></div><figcaption>O laboratório pessoal deste curso nêo implementa contas reais.</figcaption></figure><div class="quiz" data-answer="b"><p class="qk">Teste-se</p><p class="q">Um botêo escondido impede sozinho uma alteraçêo indevida?</p><button class="opt" data-k="a" data-fb="Essa escolha nêo verifica a condiçêo importante deste caso.">Sim, ninguém consegue clicar</button><button class="opt" data-k="b" data-fb="Correto. Esta opçêo aplica o critério apresentado na aula.">Nêo, a operaçêo precisa conferir</button><button class="opt" data-k="c" data-fb="Essa escolha deixa o problema principal sem verificaçêo.">Sim, se a página tiver senha</button><p class="qfb" aria-live="polite"></p></div><div class="calma"><p><span class="k">Se travou aqui, é normal</span>Trabalhe no papel. A meta é entender a regra antes de configurar qualquer serviço.</p></div></section>

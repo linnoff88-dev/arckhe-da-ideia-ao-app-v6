@@ -10,7 +10,7 @@ Curso e arquivos essenciais responderam HTTP 200 e sêo idênticos ao local (ver
 Pushes concluídos nos três remotos corretos. Nêo foi consultado Vercel. Commits:
 - portal: c9951c6a8464bb2e6999a06226137fb179ad5bce
 - ARCKHÉbuscas: e06cce6883601a4bca03d0b1e30d57a0fce0c41d
-- ARCKHÉpro-mono: dceb2d14d0fe0ab38e699cce5f6621e8b6e5505b
+- ARCKHÉ AI-mono: dceb2d14d0fe0ab38e699cce5f6621e8b6e5505b
 
 API GitHub autorizada permanentemente pelo usuário em 2026-10-05; regra gravada em ~/.claude/CLAUDE.md e ~/.codex/AGENTS.md. Nenhuma API de modelos foi usada.
 

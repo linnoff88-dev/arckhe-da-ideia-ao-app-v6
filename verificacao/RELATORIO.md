@@ -16,4 +16,4 @@ Nêo realizado: teste humano; auditoria independente de segurança. Aplicativo �
 
 ## Publicaçêo confirmada
 
-GitHub Pages: sete arquivos verificados com HTTP 200 e igualdade de bytes. Catálogos enviados: portal c9951c6, ARCKHÉbuscas e06cce6, ARCKHÉpro-mono dceb2d1. Base final: 18.471 itens, com a nova entrada classificada.
+GitHub Pages: sete arquivos verificados com HTTP 200 e igualdade de bytes. Catálogos enviados: portal c9951c6, ARCKHÉbuscas e06cce6, ARCKHÉ AI-mono dceb2d1. Base final: 18.471 itens, com a nova entrada classificada.

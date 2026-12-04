@@ -1,24 +1,35 @@
-<!doctype html>
-<html lang="pt-BR"><head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Meu organizador — laboratório do curso</title>
-<style>
-:root{color-scheme:light;--ink:#242b28;--paper:#f7f3ea;--green:#0e6b55}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:28px 20px}h1{font:500 clamp(32px,6vw,52px)/1.1 Georgia,serif}a{color:var(--green)}.eyebrow{font-size:14px;letter-spacing:.1em;text-transform:uppercase}.notice{padding:14px 18px;border-left:4px solid var(--green);background:#e7efe9}form,.panel{background:white;border:1px solid #c5cec8;padding:22px;border-radius:12px;margin:20px 0}label{display:block;font-weight:600;margin:10px 0}input,select,button{font:inherit;max-width:100%;padding:10px 14px;border-radius:7px;border:1px solid #728078}input:not([type=file]),select{width:100%;background:white;color:var(--ink)}button{background:var(--green);color:white;cursor:pointer;margin:6px 4px 6px 0}button.secondary{background:white;color:var(--green)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9b5400;outline-offset:3px}.row{display:flex;gap:18px;align-items:end}.row>*{flex:1}.item{padding:14px 0;border-bottom:1px solid #d6ddd8}.item h3{margin:0;overflow-wrap:anywhere}.meta{font-size:15px;color:#47554d}.item button{font-size:16px}.empty{padding:20px 0}#status{min-height:1.6em;font-weight:600}#status[data-error=true]{color:#a32c22}footer{margin-top:32px;font-size:15px}small{font-size:15px}.tools{display:flex;flex-wrap:wrap;gap:8px}#importFile{display:block;font-size:16px}#recovery{background:#fff3df;padding:14px} [hidden]{display:none!important}@media(max-width:550px){.row{display:block}}
-</style></head><body><main>
-<p class="eyebrow">Da Ideia ao App v6 · laboratório</p><h1>Meu organizador</h1>
-<p class="notice">Use somente demandas fictícias. Os registros ficam neste navegador. Esta demonstraçêo nêo possui contas, colaboraçêo ou proteçêo multiusuário.</p>
-<p><a href="../curso.html#aula-5">Voltar ao curso</a> · <a href="../materiais/kit-organizador.zip" download>Baixar o kit editável</a></p>
-<div id="recovery" hidden><p>Os dados locais nêo puderam ser lidos. Nenhum registro foi apagado. Exporte o conteúdo original antes de tentar recuperar.</p><button id="rawExport" type="button">Exportar conteúdo original</button></div>
-<form id="taskForm" novalidate><h2>Nova demanda</h2><label for="title">Título</label><input id="title" name="title" maxlength="120" required autocomplete="off" placeholder="Ex.: Preparar material de treino">
-<label for="due">Prazo opcional</label><input type="date" id="due" name="due"><button type="submit">Adicionar</button></form>
-<p id="status" role="status" aria-live="polite"></p>
-<section class="panel" aria-labelledby="listTitle"><h2 id="listTitle">Minhas demandas</h2><div class="row"><label for="filter">Situaçêo<select id="filter"><option value="all">Todas</option><option value="pending">Pendentes</option><option value="done">Concluídas</option></select></label><label for="search">Buscar título<input id="search" type="search" placeholder="Digite parte do título"></label></div>
-<p id="count" class="meta"></p><div id="list"></div></section>
-<section class="panel" aria-labelledby="copyTitle"><h2 id="copyTitle">Cópia dos registros</h2><p>Exportar baixa um arquivo. Importar valida o arquivo e pede confirmaçêo antes de substituir a lista deste navegador. Limite: 1.000 demandas e arquivo de 1 MB.</p><button id="exportBtn" type="button">Exportar cópia</button>
-<label for="importFile">Importar cópia</label><input id="importFile" type="file" accept=".json,application/json"><small>Teste a restauraçêo em uma janela privada para preservar sua lista original.</small></section>
-<footer>Curso aberto e gratuito · <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a> · Dados de treino · versêo 1.0.0</footer>
-</main><script>
-'use strict';
+<!doctype html> <html lang="pt-BR"><head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"> <title>Meu organizador — laboratório do curso</title> <style>:root{color-scheme:light;--ink:#242b28;--paper:#f7f3ea;--green:#0e6b55}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 system-ui,sans-serif}main{max-width:850px;margin:auto;padding:28px 20px}h1{font:500 clamp(32px,6vw,52px)/1.1 Georgia,serif}a{color:var(--green)}.eyebrow{font-size:14px;letter-spacing:.1em;text-transform:uppercase}.notice{padding:14px 18px;border-left:4px solid var(--green);background:#e7efe9}.panel,form{background:#fff;border:1px solid #c5cec8;padding:22px;border-radius:12px;margin:20px 0}label{display:block;font-weight:600;margin:10px 0}button,input,select{font:inherit;max-width:100%;padding:10px 14px;border-radius:7px;border:1px solid #728078}input:not([type=file]),select{width:100%;background:#fff;color:var(--ink)}button{background:var(--green);color:#fff;cursor:pointer;margin:6px 4px 6px 0}button.secondary{background:#fff;color:var(--green)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9b5400;outline-offset:3px}.row{display:flex;gap:18px;align-items:end}.row>*{flex:1}.item{padding:14px 0;border-bottom:1px solid #d6ddd8}.item h3{margin:0;overflow-wrap:anywhere}.meta{font-size:15px;color:#47554d}.item button{font-size:16px}.empty{padding:20px 0}#status{min-height:1.6em;font-weight:600}#status[data-error=true]{color:#a32c22}footer{margin-top:32px;font-size:15px}small{font-size:15px}.tools{display:flex;flex-wrap:wrap;gap:8px}#importFile{display:block;font-size:16px}#recovery{background:#fff3df;padding:14px}[hidden]{display:none!important}@media(max-width:550px){.row{display:block}}/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F6F1E7;--bg2:#EFE8D8;--panel:#FFFFFF;--ink:#2A2620;--ink-soft:#463F33;--muted:#736A58;--faint:#9A9182;--line:#E4DAC7;--line2:#D7CBB2;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-theme=sepia]{--bg:#ECE0C9;--bg2:#E4D6BB;--panel:#F5ECD7;--ink:#43331F;--ink-soft:#5A4A34;--muted:#7C6A50;--faint:#9C8A6C;--line:#D8C8A9;--line2:#C9B792;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito] .wrap{max-width:920px}html[data-line-width="70"],html[data-line-width=largo] .wrap{max-width:1240px}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style></head><body><main> <p class="eyebrow">Da Ideia ao App v6 · laboratório</p><h1>Meu organizador</h1> <p class="notice">Use somente demandas fictícias. Os registros ficam neste navegador. Esta demonstração não possui contas, colaboração ou proteção multiusuário.</p> <p><a href="../curso.html#aula-5">Voltar ao curso</a> · <a href="../materiais/kit-organizador.zip" download>Baixar o kit editável</a></p> <div id="recovery" hidden><p>Os dados locais não puderam ser lidos. Nenhum registro foi apagado. Exporte o conteúdo original antes de tentar recuperar.</p><button id="rawExport" type="button">Exportar conteúdo original</button></div> <form id="taskForm" novalidate><h2>Nova demanda</h2><label for="title">Título</label><input id="title" name="title" maxlength="120" required autocomplete="off" placeholder="Ex.: Preparar material de treino"> <label for="due">Prazo opcional</label><input type="date" id="due" name="due"><button type="submit">Adicionar</button></form> <p id="status" role="status" aria-live="polite"></p> <section class="panel" aria-labelledby="listTitle"><h2 id="listTitle">Minhas demandas</h2><div class="row"><label for="filter">Situação<select id="filter"><option value="all">Todas</option><option value="pending">Pendentes</option><option value="done">Concluídas</option></select></label><label for="search">Buscar título<input id="search" type="search" placeholder="Digite parte do título"></label></div> <p id="count" class="meta"></p><div id="list"></div></section> <section class="panel" aria-labelledby="copyTitle"><h2 id="copyTitle">Cópia dos registros</h2><p>Exportar baixa um arquivo. Importar valida o arquivo e pede confirmação antes de substituir a lista deste navegador. Limite: 1.000 demandas e arquivo de 1 MB.</p><button id="exportBtn" type="button">Exportar cópia</button> <label for="importFile">Importar cópia</label><input id="importFile" type="file" accept=".json,application/json"><small>Teste a restauração em uma janela privada para preservar sua lista original.</small></section> <footer>Curso aberto e gratuito · <a href="https://linnoff88-dev.github.io/arckhe-ai/">Arckhé</a> · Dados de treino · versão 1.0.0</footer> </main><script> 'use strict';
 const STORE='ARCKHÉ-ideia-app-lab-v1', MAX_TASKS=1000;
 const el=id=>document.getElementById(id);
 let tasks=[],broken=false,raw='';
@@ -31,11 +42,11 @@ function validate(data){
   ids.add(t.id);return{id:t.id,title:t.title.trim(),due:t.due,done:t.done};
  });
 }
-try{raw=localStorage.getItem(STORE)||'';if(raw)tasks=validate(JSON.parse(raw))}catch(e){broken=true;el('recovery').hidden=false;message('Nêo foi possível ler os dados locais. Preserve a cópia original.',true)}
+try{raw=localStorage.getItem(STORE)||'';if(raw)tasks=validate(JSON.parse(raw))}catch(e){broken=true;el('recovery').hidden=false;message('Não foi possível ler os dados locais. Preserve a cópia original.',true)}
 function save(next){
  if(broken){message('Recupere os dados antes de alterar a lista.',true);return false}
  try{localStorage.setItem(STORE,JSON.stringify({version:1,tasks:next}));tasks=next;render();return true}
- catch(e){message('Nêo foi possível salvar. Exporte uma cópia e confira as configurações do navegador.',true);return false}
+ catch(e){message('Não foi possível salvar. Exporte uma cópia e confira as configurações do navegador.',true);return false}
 }
 function render(){
  const list=el('list');list.replaceChildren();
@@ -48,9 +59,49 @@ function render(){
 el('taskForm').addEventListener('submit',event=>{event.preventDefault();const title=el('title').value.trim(),due=el('due').value;if(!title){message('Preencha o título da demanda.',true);el('title').focus();return}if(title.length>120||!validDate(due)){message('Confira o título e o prazo informado.',true);return}if(tasks.length>=MAX_TASKS){message('Limite de 1.000 demandas atingido. Exporte sua cópia.',true);return}const id=globalThis.crypto?.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);if(save([...tasks,{id,title,due,done:false}])){el('taskForm').reset();message('Demanda adicionada.');el('title').focus()}});
 for(const id of ['filter','search'])el(id).addEventListener('input',render);
 function download(content,name,type='application/json'){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-el('exportBtn').addEventListener('click',()=>{if(broken){message('Use Exportar conteúdo original para preservar a recuperaçêo.',true);return}download(JSON.stringify({version:1,tasks},null,2),'demandas-treino.json');message('Cópia preparada. Confira o arquivo baixado.')});
+el('exportBtn').addEventListener('click',()=>{if(broken){message('Use Exportar conteúdo original para preservar a recuperação.',true);return}download(JSON.stringify({version:1,tasks},null,2),'demandas-treino.json');message('Cópia preparada. Confira o arquivo baixado.')});
 el('rawExport').addEventListener('click',()=>download(raw,'dados-originais.txt','text/plain'));
-el('importFile').addEventListener('change',async()=>{const file=el('importFile').files[0];if(!file)return;try{if(file.size>1024*1024)throw Error('Arquivo grande');const next=validate(JSON.parse(await file.text()));if(!confirm(`Substituir a lista deste navegador por ${next.length} demanda(s)? Exporte uma cópia antes de continuar.`)){message('Importaçêo cancelada. Lista preservada.');return}const wasBroken=broken;broken=false;if(save(next)){el('recovery').hidden=true;message('Cópia importada. Confira os títulos e as situações.')}else broken=wasBroken}catch(e){message('Arquivo inválido. A lista atual foi preservada.',true)}finally{el('importFile').value=''}});
-window.addEventListener('storage',event=>{if(event.key===STORE){try{tasks=event.newValue?validate(JSON.parse(event.newValue)):[];broken=false;el('recovery').hidden=true;render();message('Lista atualizada por outra aba.')}catch(e){broken=true;raw=event.newValue||'';el('recovery').hidden=false;message('Outra aba gravou dados que nêo puderam ser lidos.',true)}}});
-render();
-</script></body></html>
+el('importFile').addEventListener('change',async()=>{const file=el('importFile').files[0];if(!file)return;try{if(file.size>1024*1024)throw Error('Arquivo grande');const next=validate(JSON.parse(await file.text()));if(!confirm(`Substituir a lista deste navegador por ${next.length} demanda(s)? Exporte uma cópia antes de continuar.`)){message('Importação cancelada. Lista preservada.');return}const wasBroken=broken;broken=false;if(save(next)){el('recovery').hidden=true;message('Cópia importada. Confira os títulos e as situações.')}else broken=wasBroken}catch(e){message('Arquivo inválido. A lista atual foi preservada.',true)}finally{el('importFile').value=''}});
+window.addEventListener('storage',event=>{if(event.key===STORE){try{tasks=event.newValue?validate(JSON.parse(event.newValue)):[];broken=false;el('recovery').hidden=true;render();message('Lista atualizada por outra aba.')}catch(e){broken=true;raw=event.newValue||'';el('recovery').hidden=false;message('Outra aba gravou dados que não puderam ser lidos.',true)}}});
+render(); </script><script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body></html> 
